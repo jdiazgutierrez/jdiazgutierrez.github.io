@@ -2,9 +2,9 @@
     
 affiliations:
 - affiliation:
-    email: juliand3@illinois.edu
-    name: University of Illinois Urbana-Champaign
-    title: PhD in Agricultural and Applied Economics
+    email: j.diaz-gutierrez@exeter.ac.uk
+    name: University of Exeter
+    title: Honorary Lecturer, Department of Economics
 cv: cv.pdf
 date: "2022-04-29"
 draft: false
@@ -26,7 +26,7 @@ title: about
 
 Welcome to my website!
 
-I am an applied microeconomist. I completed my PhD in Agricultural and Applied Economics at the University of Illinois Urbana-Champaign in 2026.
+I am an applied microeconomist and an Honorary Lecturer in the Department of Economics at the [University of Exeter Business School](https://business-school.exeter.ac.uk/). I completed my PhD in Agricultural and Applied Economics at the University of Illinois Urbana-Champaign in 2026.
 
 My research interests are in health, development, and labor economics, with a secondary field in environmental economics. My work examines how economic shocks—from automation and trade liberalization to immigration enforcement—affect health, fertility, labor markets, and development, with a focus on Latin America. My job market paper investigates how increased U.S. industrial automation impacts infant mortality in Mexico through labor market disruptions in export-oriented manufacturing. Related projects study the effects of Colombia's trade liberalization on substance abuse and of U.S. deportations on fertility in Mexican origin communities.
 
